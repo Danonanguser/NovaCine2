@@ -1,0 +1,639 @@
+
+/* ==================================================
+   NOVACINE - ESTILO GERAL
+   DESKTOP PRIMEIRO
+================================================== */
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #101018;
+    color: #ffffff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 7%;
+    background: #171722;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #29293b;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #e83b55;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu a {
+    color: #eeeeee;
+    font-weight: bold;
+    transition: color .2s;
+}
+
+.menu a:hover {
+    color: #e83b55;
+}
+
+
+/* ÁREA PRINCIPAL */
+
+main {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px 5%;
+}
+
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    padding: 65px;
+    margin-bottom: 70px;
+    border-radius: 18px;
+    background:
+        linear-gradient(90deg, #171722 35%, rgba(23,23,34,.65)),
+        url("fotos/Horizonte.png") center/cover;
+}
+
+.apresentacao > div {
+    max-width: 650px;
+}
+
+.subtitulo {
+    color: #e83b55;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.apresentacao h1 {
+    font-size: 48px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.apresentacao p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+    background: #e83b55;
+    color: #ffffff;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: background .2s, transform .2s;
+}
+
+.botao:hover {
+    background: #c92742;
+    transform: translateY(-2px);
+}
+
+
+/* FILMES */
+
+.secao-filmes {
+    margin-bottom: 60px;
+}
+
+.secao-filmes h2,
+.pagina-precos h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.descricao-secao {
+    color: #b8b8c7;
+    margin-bottom: 30px;
+}
+
+.filmes-carousel {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 10px 5px 25px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+.filmes-carousel:focus-visible {
+    outline: 2px solid #e83b55;
+}
+
+.card-filme {
+    flex: 0 0 260px;
+    background: #1c1c29;
+    border-radius: 12px;
+    overflow: hidden;
+    scroll-snap-align: start;
+    border: 1px solid #303043;
+}
+
+.card-filme img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.conteudo-filme {
+    padding: 20px;
+}
+
+.conteudo-filme h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.conteudo-filme p {
+    color: #c3c3d0;
+    margin-bottom: 8px;
+}
+
+.conteudo-filme .botao {
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+/* FORMULÁRIOS */
+
+.pagina-formulario {
+    min-height: 650px;
+}
+
+.formulario-container {
+    width: 100%;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 40px;
+    background: #1b1b28;
+    border: 1px solid #303043;
+    border-radius: 15px;
+}
+
+.formulario-container h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.formulario-container > p {
+    color: #c2c2cf;
+    margin-bottom: 20px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 13px;
+    background: #101018;
+    color: #ffffff;
+    border: 1px solid #45455b;
+    border-radius: 6px;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+    outline: 2px solid #e83b55;
+    border-color: transparent;
+}
+
+.formulario button {
+    margin-top: 20px;
+}
+
+.termos {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.termos input {
+    width: auto;
+    min-height: auto;
+}
+
+
+/* ASSENTOS */
+
+.tela-cinema {
+    background: #eeeeee;
+    color: #171722;
+    text-align: center;
+    padding: 12px;
+    margin: 20px 30px 30px;
+    border-radius: 50% 50% 8px 8px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.mapa-assentos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.fileira-assentos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.fileira-assentos > span {
+    width: 20px;
+    font-weight: bold;
+}
+
+.assento {
+    width: 48px;
+    height: 43px;
+    border: none;
+    border-radius: 8px 8px 4px 4px;
+    background: #369c68;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.assento:hover:not(:disabled) {
+    transform: scale(1.08);
+}
+
+.assento-selecionado {
+    background: #e83b55;
+}
+
+.assento-indisponivel,
+.assento:disabled {
+    background: #555565;
+    color: #dddddd;
+    cursor: not-allowed;
+}
+
+.legenda-assentos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+    color: #ccccd5;
+}
+
+.legenda-assentos span::before {
+    content: "";
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-right: 8px;
+    border-radius: 3px;
+    background: #369c68;
+}
+
+.legenda-assentos span:nth-child(2)::before {
+    background: #e83b55;
+}
+
+.legenda-assentos span:nth-child(3)::before {
+    background: #555565;
+}
+
+
+/* PREÇOS */
+
+.pagina-precos {
+    min-height: 650px;
+}
+
+.cabecalho-pagina {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.cabecalho-pagina h1 {
+    font-size: 38px;
+}
+
+.cabecalho-pagina p {
+    color: #bdbdca;
+}
+
+.lista-precos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 65px;
+}
+
+.item-preco {
+    padding: 30px 22px;
+    background: #1c1c29;
+    border: 1px solid #303043;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.item-preco h2 {
+    font-size: 23px;
+}
+
+.valor-ingresso {
+    font-size: 30px;
+    font-weight: bold;
+    color: #e83b55;
+    margin: 20px 0;
+}
+
+.item-preco .botao {
+    width: 100%;
+}
+
+.secao-pagamentos {
+    margin-bottom: 60px;
+}
+
+.lista-pagamentos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.item-pagamento {
+    padding: 25px;
+    background: #1c1c29;
+    border-radius: 10px;
+}
+
+.item-pagamento p {
+    color: #c2c2cf;
+}
+
+.faq-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.faq-container details {
+    padding: 20px;
+    margin-top: 12px;
+    background: #1c1c29;
+    border-radius: 8px;
+    border: 1px solid #303043;
+}
+
+.faq-container summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-container details p {
+    margin-top: 15px;
+    color: #c2c2cf;
+}
+
+
+/* MENSAGENS */
+
+.mensagem-acessivel {
+    padding: 13px;
+    border-radius: 7px;
+    margin: 15px 0;
+}
+
+.sucesso {
+    background: #174a32;
+    color: #b7f3d1;
+}
+
+.erro {
+    background: #5a202b;
+    color: #ffd4db;
+}
+
+
+/* RODAPÉ */
+
+.rodape {
+    padding: 35px;
+    text-align: center;
+    background: #171722;
+    border-top: 1px solid #29293b;
+    color: #bdbdca;
+}
+
+
+/* ACESSIBILIDADE */
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+}
+
+
+/* ==================================================
+   RESPONSIVIDADE - TABLETS
+================================================== */
+
+@media (max-width: 1000px) {
+
+    .lista-precos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .apresentacao {
+        padding: 45px;
+    }
+
+}
+
+
+/* ==================================================
+   RESPONSIVIDADE - CELULARES
+================================================== */
+
+@media (max-width: 700px) {
+
+    .cabecalho {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 22px;
+    }
+
+    main {
+        padding: 30px 5%;
+    }
+
+    .apresentacao {
+        min-height: 350px;
+        padding: 25px;
+    }
+
+    .apresentacao h1 {
+        font-size: 34px;
+    }
+
+    .apresentacao p {
+        font-size: 16px;
+    }
+
+    .card-filme {
+        flex-basis: 75vw;
+    }
+
+    .lista-precos {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-pagamentos {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario-container {
+        padding: 25px 18px;
+    }
+
+    .fileira-assentos {
+        gap: 8px;
+    }
+
+    .assento {
+        width: 40px;
+        height: 40px;
+    }
+
+    .tela-cinema {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .legenda-assentos {
+        gap: 10px;
+        font-size: 12px;
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 380px) {
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .menu {
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .apresentacao h1 {
+        font-size: 28px;
+    }
+
+    .fileira-assentos {
+        gap: 5px;
+    }
+
+    .assento {
+        width: 35px;
+        height: 35px;
+    }
+
+}
+
+
+/* MOVIMENTO REDUZIDO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
